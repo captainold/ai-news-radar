@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26T18:15:33.884870Z",
+  "generated_at": "2026-12-26T22:09:16.120735Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
       "item_count": 246,
-      "duration_ms": 3014,
+      "duration_ms": 2288,
       "error": null
     },
     {
       "site_id": "aibreakfast",
       "site_name": "AI Breakfast",
-      "ok": true,
-      "item_count": 9,
-      "duration_ms": 624,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 150,
+      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://aibreakfast.beehiiv.com/"
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 19,
-      "duration_ms": 30,
+      "duration_ms": 292,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 487,
+      "duration_ms": 609,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 466,
+      "duration_ms": 349,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181488,
+      "duration_ms": 181533,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -54,23 +54,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 995,
+      "duration_ms": 540,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3007,
-      "duration_ms": 1589,
+      "item_count": 2945,
+      "duration_ms": 894,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 61,
-      "duration_ms": 1032,
+      "item_count": 59,
+      "duration_ms": 509,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5010,
+      "duration_ms": 5311,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 2535,
+      "duration_ms": 1829,
       "error": null
     },
     {
@@ -94,19 +94,20 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 125,
-      "duration_ms": 1227,
+      "duration_ms": 906,
       "error": null
     }
   ],
-  "successful_sites": 10,
+  "successful_sites": 9,
   "failed_sites": [
+    "aibreakfast",
     "iris",
     "aihubtoday"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 4647,
-  "items_before_topic_filter": 3562,
-  "items_in_24h": 275,
+  "fetched_raw_items": 4574,
+  "items_before_topic_filter": 3541,
+  "items_in_24h": 274,
   "rss_opml": {
     "enabled": false,
     "path": null,
